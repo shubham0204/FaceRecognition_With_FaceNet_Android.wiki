@@ -21,7 +21,7 @@
  private val useXNNPack = true
 ```
 
-### Major Updates - October 2021
+### Updates - October 2021
 
 - The app now has a **face mask detection feature** with models obtained from
   [achen353/Face-Mask-Detector](https://github.com/achen353/Face-Mask-Detector) repo.
@@ -45,7 +45,7 @@ You may use different configurations in the `Models` class.
   by the system itself. See [Request app permissions](https://developer.android.com/training/permissions/requesting).
 
 
-### Major Updates - July 2021
+### Updates - July 2021
 
 - We'll now use the `PreviewView` from Camera instead of directly using the `TextureView`.
   See the [official Android documentation for `PreviewView`](https://developer.android.com/training/camerax/preview)
@@ -74,7 +74,7 @@ You may use different configurations in the `Models` class.
 - A `TextView` is now added on the screen which logs important information like number of images scanned, similarity score for
   users, etc.
 
-### June 2021
+### Updates - June 2021
 
 * The source of the FaceNet model has been changed. We'll now use the FaceNet model
   from [sirius-ai/MobileFaceNet_TF](https://github.com/sirius-ai/MobileFaceNet_TF)
@@ -84,7 +84,7 @@ You may use different configurations in the `Models` class.
 minSdkVersion 23
 ```
 
-### December 2020
+### Updates - December 2020
 
 * Lens Facing of the camera can be changed now. A button is provided on the main screen itself.
 * For multiple images for a single user, we compute the score for each image. An average score is computed for each group.
